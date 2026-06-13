@@ -1,0 +1,6 @@
+{
+  "name": "DRIFTOY",
+  "description": "Oyuncak arabalarınız için ekran üzerinde interaktif, gerçekçi yol ve drift simülasyonu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

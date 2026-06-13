@@ -1,0 +1,23 @@
+{
+  "short_name": "DRIFTOY",
+  "name": "DRIFTOY - Oyuncak Araba Drift Simülatörü",
+  "icons": [
+    {
+      "src": "/logo/driftoy%20logo.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo/driftoy%20logo.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0a0a0a",
+  "theme_color": "#eab308",
+  "display": "standalone",
+  "orientation": "portrait"
+}
